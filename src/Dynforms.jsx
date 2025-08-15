@@ -4,6 +4,8 @@ import './Dynform.css';
 
 const Dynform = () => {
   const [questions, setQuestions] = useState([
+
+    
     { id: 1, text: '' }
   ]);
 
