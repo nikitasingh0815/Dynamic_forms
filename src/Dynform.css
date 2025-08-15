@@ -1,0 +1,61 @@
+/* Dynform.css */
+/* styles.css */
+.form-container {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.form-editor, .form-preview {
+  width: 50%;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+.question-box {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.question-box input {
+  width: calc(100% - 30px);
+  padding: 8px;
+  font-size: 16px;
+}
+
+.question-box button {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.add-button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #13c4f0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: #d4dad4;
+}
+
+.form-preview ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.form-preview li {
+  padding: 5px 0;
+}
